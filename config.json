@@ -1,0 +1,19 @@
+{
+  "reddit": [
+    "MachineLearning",
+    "LocalLLaMA",
+    "quant",
+    "algotrading",
+    "deeplearning",
+    "programming"
+  ],
+  "x_topics": [
+    "AI",
+    "MachineLearning",
+    "opensource",
+    "Technology",
+    "quant"
+  ],
+  "github_trending": true,
+  "hacker_news": true
+}

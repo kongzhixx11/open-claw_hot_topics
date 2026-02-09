@@ -1,0 +1,51 @@
+{
+  "name": "hot-topics",
+  "version": "1.0.0",
+  "description": "Daily hot topics digest from X, Reddit, AI, quant, and open source",
+  "commands": [
+    {
+      "name": "hot_morning",
+      "description": "Get morning hot topics digest",
+      "usage": "/hot_morning",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --morning"
+    },
+    {
+      "name": "hot_evening",
+      "description": "Get evening hot topics digest",
+      "usage": "/hot_evening",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --evening"
+    },
+    {
+      "name": "hot_full",
+      "description": "Get full daily digest",
+      "usage": "/hot_full",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --full"
+    },
+    {
+      "name": "hot_config",
+      "description": "Configure hot topics sources",
+      "usage": "/hot_config --list | --add-reddit r/name | --remove-reddit r/name",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --config $1 $2"
+    },
+    {
+      "name": "hot_ai",
+      "description": "AI news only",
+      "usage": "/hot_ai",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --ai"
+    },
+    {
+      "name": "hot_quant",
+      "description": "Quant resources only",
+      "usage": "/hot_quant",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --quant"
+    },
+    {
+      "name": "hot_opensource",
+      "description": "Open source projects only",
+      "usage": "/hot_opensource",
+      "script": "python3 ~/.openclaw/skills/hot-topics/hot_topics.py --opensource"
+    }
+  ],
+  "keywords": ["hot", "topics", "digest", "reddit", "ai", "quant", "opensource", "daily"],
+  "author": "Sylphi"
+}
